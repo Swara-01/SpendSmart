@@ -859,3 +859,29 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
+/* ---------- Edit / Delete buttons ---------- */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  color: var(--muted);
+  opacity: 1;
+}
+
+.icon-btn svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.icon-btn:hover {
+  color: var(--text);
+}
+
+.icon-btn.delete:hover {
+  color: var(--expense);
+}
